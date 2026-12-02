@@ -1,6 +1,6 @@
 <h1>ExpNo 2 : Implement Depth First Search Traversal of a Graph</h1> 
-<h3>Name: </h3>
-<h3>Register Number:     </h3>
+<h3>Name: Varadaram SK </h3>
+<h3>Register Number: 2122223040232   </h3>
 <H3>Aim:</H3>
 <p> To Implement Depth First Search Traversal of a Graph using Python 3.</p>
 <h3>Theory:</h3>
@@ -54,6 +54,12 @@ Now, the Stack becomes empty, which means we have visited all the nodes, and our
  <li>If Not Visited, add it to the STACK. Else Call The Function Again Until No more nodes needs to be visited.</li>
 </ol></B>
 
+
+## PROGRAM
+
+![image](https://github.com/user-attachments/assets/6e1f6aa1-9292-4167-ac70-2e585b05aba3)
+
+
 <hr>
 <h3>Sample Input</h3>
 <hr>
@@ -69,10 +75,8 @@ G F <BR>
 F H <BR>
 <hr>
 <h3>Sample Output</h3>
-<hr>
-['A', 'B', 'E', 'D', 'C', 'G', 'F', 'H']
 
-<hr>
+![Screenshot 2025-03-24 092025](https://github.com/user-attachments/assets/09bf9824-8fdd-43cb-b33b-8c2f7326531f)
 
 <hr>
 <h3>Sample Input</h3>
@@ -85,10 +89,10 @@ F H <BR>
 2 4 <BR>
 <hr>
 <h3>Sample Output</h3>
-<hr>
-['0', '1', '2', '3', '4']
 
-<hr>
+![image](https://github.com/user-attachments/assets/fa9be7da-95a7-44a3-8cc2-7502f0cee25d)
+
+
 <h3>Result:</h3>
 <hr>
 <p>Thus,a Graph was constructed and implementation of Depth First Search for the same graph was done successfully.</p>
